@@ -72,3 +72,9 @@
 
 ![WhatsApp Image 2025-03-20 at 11 32 22_ba2e2c02](https://github.com/user-attachments/assets/406ddd39-d2b3-4598-80db-e24b837c7d94)
 ## 2.6.1 Concept 5    
+
+
+
+![WhatsApp Image 2025-03-20 at 12 07 28_47765169](https://github.com/user-attachments/assets/2205f4d7-c749-427a-8893-be3091c9382f)
+
+
