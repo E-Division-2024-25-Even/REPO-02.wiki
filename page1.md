@@ -12,15 +12,15 @@
 
 | Sl.No | Questions                                      | Answer                                                                 | Objective/Function/Constraint |
 |-------|-----------------------------------------------|------------------------------------------------------------------------|-------------------------------|
-| 1.    | Should the machine be automatic or manual?   | The Machine should be semiautomatic                                  | Objective                     |
-| 2.    | Machine should be fixed or portable?         | The Machine should be portable                                       | Objective                     |
+| 1.    | Key design considerations?  | Durability, accuracy, engagement, safety                                  | Objective                     |
+| 2.    | Ensuring long-term performance?        | High-quality materials, easy maintenance.                                       | Objective                     |
 | 3.    | What should be the maximum weight of Machine?| Less than 2kgs                                                      | Constraint                    |
-| 4.    | What should be the Size of Machine?         | Dimensions : 1.5 ft X 1.5 ft X 1.5 ft                               | Constraint                    |
-| 5.    | How many caps should be fixed per minute?   | At least two caps per minute                                        | Constraint                    |
-| 6.    | What should be the size of the bottle used? | One litre Bisleri bottle                                            | Constraint                    |
+| 4.    | What should be the Size of Machine?         | small                            | Constraint                    |
+| 5.    | Implementing random mole appearances?   | Randomization algorithm controls movement.                                       | Constraint                    |
+| 6.    | Safety measures included? | Soft hammer, enclosed electronics.                                           | Constraint                    |
 | 7.    | Should the machine be user friendly?        | Yes                                                                | Objective                     |
-| 8.    | What other features are expected?          | It should have an indicator to signal process completion, It must be clean and hygienic, Should sense the bottle | Function                      |
-| 9.    | How much machine can cost?                 | Try to make it within Rs 4000                                      | Constraint                    |
+| 8.    | Enhancing the gaming experience?        | LED lights, sounds, difficulty levels. | Function                      |
+| 9.    | How much machine can cost?                 | Try to make it within Rs 3000                                      | Constraint                    |
 
 
 ### 1.2 Basic Survey and Requirements
@@ -32,7 +32,7 @@
 | 1.    | Weight of Machine              | It should be easy to carry and transportable              |
 | 2.    | No of operations                | The machine should work fine for at least 8 to 10 attempts |
 | 3.    | Cost                            | Machine should be built with minimum budget               |
-| 4.    | Engagement        |  The game should last atleast 5 min           |
+| 4.    | Engagement        |  The game should be longlasting |
 | 5.    | Materials to be used            | Materials used to build, must be durable and should not break during the game |
 
 
@@ -46,12 +46,12 @@
 |-------|------------------------------------|
 | 01    | Machine should be Semi-automatic. |
 | 02    | Machine should be portable.       |
-| 03    | Machine should be hygienic.       |
+| 03    | Machine should be easy to use.       |
 | 04    | Machine should be User-friendly.  |
 
 # Problem definition version 1.1 :-
 
-*Design a semi-automatic bottle capping machine, which is able to do accurate and hygienic capping process, it should be portable and user-friendly*
+*Design a semi-automatic gaming machine, which is longlasting and engaging , it should be portable and user-friendly*
 
 ## 1.4 Identify constraints
 
@@ -61,20 +61,20 @@
 
 | Sl.No | Constraints                                    |
 |-------|-----------------------------------------------|
-| 01    | Machine should be less weighted.             |
+| 01    | Machine should be less than 3kgs.             |
 | 02    | Dimensions 5 cubic ft                        |
-| 03    | Machine should fix at least two caps per minute. |
-| 04    | One litre Bisleri bottle should be capped.   |
-| 05    | Machine should cap one bottle at a time.     |
-| 06    | The machine should work for 3 HRS continuously. |
+| 03    | machine should atleast provide 10 min of uninterrented gaming |
+| 04    | 1 player can play at once   |
+| 05    |   Must fit within arcade or entertainment centers without occupying excessive space.  |
+| 06    | The machine should work for 1.5 HRS continuously. |
 | 07    | Machine should be durable for 8 to 10 uses.  |
-| 08    | It must be made up of non-toxic material.    |
-| 09    | Cost of the machine should be within Rs-4000 |
+| 08    | It must be made up of durable material.    |
+| 09    | Cost of the machine should be within Rs-3000|
 
 
 # Problem definition version 1.2 :-
 
-*Design a semi-automatic bottle capping machine, which is able to do accurate and hygienic capping process, it should be portable and user-friendly. Machine must not exceed the volume of 5 cubic feet, should be able to cap at least two bottles (each 1 litre) per minute, budget to build should not exceed Rs. 4000 and it should work for 3 hours continuously.*
+*Design a semi-automatic gaming machine, which is able to provide 10 minutes of uninterrepted gaming , it should be portable and user-friendly. Machine must not exceed the volume of 5 cubic feet, budget to build should not exceed Rs. 3000 and it should work for 1.5 hours continuously.*
 
 ## 1.5 Establish Functions
 
@@ -84,17 +84,17 @@
 
 | Sl.No | Functions                                              |
 |-------|--------------------------------------------------------|
-| 01    | Cap the Bottle.                                        |
-| 02    | Capping is done clean and tightly to ensure safety.    |
-| 03    | Indicate that process has been completed to the user   |
-| 04    | Detect the level of liquid in the bottle               |
-| 05    | Detect the bottle                                      |
-| 06    | Hold Bottle                                           |
+| 01    |  random appearance of moles                                  |
+| 02    | Detects successful hits using sensors.    |
+| 03    | Tracks and displays player scores   |
+| 04    | limits game duration and manages round time               |
+| 05    | Varies mole speed and pattern for different skill levels                                         |
+| 06    | Controls game initiation and end                                          |
 
 ---
 
 # Problem definition version 1.3 :-
 
-*Design a semi-automatic bottle capping machine, which is able to do accurate and hygienic capping process, it should be portable and user-friendly. Machine must not exceed the volume of 5 cubic feet, should be able to cap at least two bottles (each 1 litre) per minute, budget to build should not exceed Rs. 4000 and it should work for 3 hours continuously. Machine should indicate the user after capping process is completed and should not do capping in case if bottle is empty/partially filled. (Detect the level of liquid in the bottle)*
+*Design a semi-automatic gaming machine, which is able to provide 10 minutes of uninterrepted gaming , it should be portable and user-friendly. Machine must not exceed the volume of 5 cubic feet, budget to build should not exceed Rs. 3000 and it should work for 1.5 hours continuously. Machine should indicate the user after playing process is completed and should not provide mole in case after loss .machine should Varie mole speed and pattern for different skill levels . machine should control game initiation and end*
 
 
