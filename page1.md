@@ -15,9 +15,9 @@
 | 1.    | Key design considerations?  | Durability, accuracy, engagement, safety                                  | Objective                     |
 | 2.    | Ensuring long-term performance?        | High-quality materials, easy maintenance.                                       | Objective                     |
 | 3.    | What should be the maximum weight of Machine?| Less than 2kgs                                                      | Constraint                    |
-| 4.    | What should be the Size of Machine?         | small                            | Constraint                    |
-| 5.    | Implementing random mole appearances?   | Randomization algorithm controls movement.                                       | Constraint                    |
-| 6.    | Safety measures included? | Soft hammer, enclosed electronics.                                           | Constraint                    |
+| 4.    | What should be the Size of Machine?         | small                            | Objective                   |
+| 5.    | Implementing random mole appearances?   | Randomization algorithm controls movement.                                       | Function                   |
+| 6.    | Safety measures included? | Soft hammer, enclosed electronics.                                           | Objective                    |
 | 7.    | Should the machine be user friendly?        | Yes                                                                | Objective                     |
 | 8.    | Enhancing the gaming experience?        | LED lights, sounds, difficulty levels. | Function                      |
 | 9.    | How much machine can cost?                 | Try to make it within Rs 3000                                      | Constraint                    |
