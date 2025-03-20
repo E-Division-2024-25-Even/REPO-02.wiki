@@ -2,7 +2,11 @@
 
 **Need statement:**  
 
-A home food outlet prepares soft drinks and stores them in plastic bottles. Because of increasing demand, the owner wishes to go for automating bottle capping.
+"There is a need for an engaging, interactive, and durable gaming machine that provides entertainment, enhances user reflexes, and ensures a seamless gaming experience. The machine should be user-friendly, visually appealing, and equipped with responsive controls, sound effects, and reliable mechanics to create an immersive and enjoyable experience for players of all ages."
+
+
+
+
 
 
 
