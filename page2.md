@@ -25,6 +25,9 @@
 
 ![image](https://github.com/user-attachments/assets/a3ed87b7-8cd6-4099-96b8-e03827af4d0a)
 
+## 2.2 Function clustering          
+![WhatsApp Image 2025-03-20 at 12 45 38_5d40d235](https://github.com/user-attachments/assets/021ed92c-1236-47ef-be1a-8de7b9a2fa8b)
+
 
 
 ## 2.4 Sub Systems Identified
