@@ -51,3 +51,21 @@
 | **Game Modes**        | Single-player      | Multiplayer        | Time-attack        | Augmented Reality  |
 | **Score Storage**      | Local memory       | Online leaderboard | QR code export     | Print-out tickets   |
 | **Rewards System**     | Tickets            | Virtual points     | Physical prizes    | Unlockable levels   |
+
+
+## 2.6 Concept Generation
+## 2.6.1 Concept 1
+![WhatsApp Image 2025-03-20 at 10 53 28_f8d24d44](https://github.com/user-attachments/assets/3987fd19-f0ab-411c-9f3a-abfc91c6f6fd)
+
+
+## 2.6.1 Concept 2
+
+![WhatsApp Image 2025-03-20 at 10 28 51_9a27ffb3](https://github.com/user-attachments/assets/e442dc7a-7e7d-4954-a311-b6f75b6a0e36)
+
+## 2.6.1 Concept 3
+
+
+![vijayalaxmi](https://github.com/user-attachments/assets/ff5b95cb-7b4a-43b7-aa81-c8ca5b8e08af)
+
+
+
